@@ -10,7 +10,7 @@ This is a keyword ranking checker PHP script that allows checking the Google ran
 
 The SERP Checker PHP script is free to use for personal and commercial use with attribution. 
 
-Please include a link to  http://www.coding-dude.com
+Please include a link to  https://www.coding-dude.com
 
 ## More Details
 
