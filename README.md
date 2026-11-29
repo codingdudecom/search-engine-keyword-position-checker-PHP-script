@@ -14,6 +14,6 @@ Please include a link to  http://www.coding-dude.com
 
 ## More Details
 
-[PHP Keyword Rank Checker](http://www.coding-dude.com/wp/php/serp-checker-php-script/)
+[PHP Keyword Rank Checker](https://www.coding-dude.com/wp/php/serp-checker-php-script/)
 
-[Online Demo](http://www.coding-dude.com/serp-checker/)
+[Online Demo](https://www.coding-dude.com/serp-checker/)
